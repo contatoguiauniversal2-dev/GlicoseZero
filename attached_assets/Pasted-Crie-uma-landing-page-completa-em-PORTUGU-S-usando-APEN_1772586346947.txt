@@ -1,0 +1,192 @@
+Crie uma landing page completa em PORTUGUÊS, usando APENAS HTML, CSS e JavaScript PURO, totalmente compatível com Netlify, SEM ERRO de “Page Not Found”.
+
+========================
+ESTRUTURA OBRIGATÓRIA
+========================
+
+- Todo o site deve funcionar a partir de UM ÚNICO ARQUIVO: index.html
+- Não usar rotas
+- Não usar frameworks
+- Não usar build tools
+- Não usar React, Vue, Vite ou similares
+- Código 100% estático
+
+Criar a seguinte estrutura de arquivos:
+
+/public
+ ├── index.html
+ ├── styles.css
+ ├── script.js
+ └── _redirects
+
+Conteúdo do arquivo _redirects (OBRIGATÓRIO):
+
+/*    /index.html   200
+
+Isso garante que o site NÃO apresente erro “Page Not Found” no Netlify.
+
+========================
+OBJETIVO DA LANDING PAGE
+========================
+
+Vender um produto digital sobre CONTROLE NATURAL DA GLICOSE, aumentando desejo, confiança e percepção de valor, preparando o visitante para finalizar a compra no checkout.
+
+Preço final do produto: R$14,99  
+Preço ancorado: R$97,00  
+
+Checkout:
+https://pay.cakto.com.br/qbbuwfa_525929
+
+========================
+IDENTIDADE VISUAL
+========================
+
+- Cores principais: verde, tons naturais, bege e branco
+- Visual limpo, profissional e confiável
+- Layout mobile-first
+- Tipografia moderna e legível
+- Animações leves (fade-in, hover)
+- Estilo saúde natural (não médico)
+
+========================
+LOGO DO PRODUTO
+========================
+
+Usar esta logo no topo da página:
+https://i.ibb.co/XrDZ8dM8/file-000000000ff862308e0831e76d32a0c2.png
+
+========================
+ESTRUTURA DA LANDING PAGE
+========================
+
+A landing page deve ter EXATAMENTE 5 SEÇÕES:
+
+------------------------------------------------
+SEÇÃO 1 – HERO
+------------------------------------------------
+Headline forte sobre controlar a glicose de forma natural
+Subheadline clara e simples
+Botão CTA grande:
+“Quero controlar minha glicose agora”
+
+------------------------------------------------
+SEÇÃO 2 – O PROBLEMA
+------------------------------------------------
+Texto falando sobre:
+- Oscilações de glicose
+- Cansaço diário
+- Medo de complicações
+- Dificuldade em manter constância
+- Frustração com soluções caras
+
+Linguagem humana, empática e acessível.
+
+------------------------------------------------
+SEÇÃO 3 – A SOLUÇÃO
+------------------------------------------------
+Apresentar o método digital:
+- Natural
+- Simples
+- Aplicável no dia a dia
+- Sem promessas médicas
+- Foco em organização e consciência
+
+------------------------------------------------
+SEÇÃO 4 – BÔNUS EXCLUSIVOS (MUITO IMPORTANTE)
+------------------------------------------------
+
+Título:
+🎁 BÔNUS EXCLUSIVOS – SOMENTE HOJE
+
+Criar 3 cards de bônus com LOGO PRÓPRIA para cada um:
+
+BÔNUS 1  
+Planilha de Controle de Glicose  
+Descrição:
+Ajuda a registrar medições diárias e acompanhar a evolução com clareza.  
+Valor individual: R$39,00  
+
+Criar uma LOGO automática com:
+- Ícone de gráfico + gota
+- Cores verdes
+- Fundo transparente
+
+---
+
+BÔNUS 2  
+Planner “Glicose Controlada em 5 Dias”  
+Descrição:
+Um plano simples para aplicar o método e criar constância rapidamente.  
+Valor individual: R$29,00  
+
+Criar uma LOGO automática com:
+- Ícone de calendário/check
+- Estilo clean
+
+---
+
+BÔNUS 3  
+Pacote de Receitas de Chás Milenares  
+Descrição:
+Receitas naturais tradicionais para auxiliar no equilíbrio da glicose.  
+Valor individual: R$29,00  
+
+Criar uma LOGO automática com:
+- Ícone de xícara de chá + folhas
+- Estilo natural
+
+Mostrar abaixo:
+
+Valor total dos bônus:
+R$39 + R$29 + R$29 = R$97,00
+
+------------------------------------------------
+SEÇÃO 5 – OFERTA FINAL + CTA
+------------------------------------------------
+
+Mostrar ancoragem forte:
+
+De R$97,00  
+Por apenas:
+
+R$14,99
+
+Texto reforçando:
+- Acesso imediato
+- Conteúdo digital
+- Aplicação simples
+- Sem risco
+
+Botão final grande:
+“Quero acessar agora por R$14,99”
+
+Botão deve levar para:
+https://pay.cakto.com.br/qbbuwfa_525929
+
+------------------------------------------------
+RODAPÉ
+------------------------------------------------
+Aviso:
+“Este conteúdo é educativo e não substitui orientação médica.”
+
+========================
+REGRAS FINAIS
+========================
+
+- Não usar inglês
+- Não usar lorem ipsum
+- Não usar promessas milagrosas
+- Não usar depoimentos falsos
+- Código organizado
+- Comentários no HTML e CSS
+- Tudo funcionando corretamente no Netlify
+
+========================
+RESULTADO ESPERADO
+========================
+
+- Página carrega sem erro 404
+- Netlify abre normalmente
+- Visual profissional
+- Alta percepção de valor
+- Pronta para vender
